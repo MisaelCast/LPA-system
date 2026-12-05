@@ -119,12 +119,6 @@ npm run lint        # ESLint
 npm run test        # Vitest
 ```
 
-## Credenciales por defecto
-
-El seed inicial crea el usuario administrador:
-
-- **Correo:** `admin@lpa.com`
-- **Contraseña:** la definida en `DEFAULT_ADMIN_PASSWORD` de `.env` (por defecto `Admin123*`).
 
 ## Documentación
 
